@@ -1,0 +1,100 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 210 40% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 40% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 40% 12%;
+
+    --primary: 84 65% 52%;
+    --primary-foreground: 210 100% 11%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 84 65% 52%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 210 100% 11%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 84 65% 52%;
+    --sidebar-primary-foreground: 210 100% 11%;
+    --sidebar-accent: 210 30% 15.9%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 210 30% 15.9%;
+    --sidebar-ring: 84 65% 52%;
+  }
+
+  .dark {
+    --background: 210 100% 11%;
+    --foreground: 0 0% 98%;
+
+    --card: 210 100% 11%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 210 100% 11%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 84 65% 52%;
+    --primary-foreground: 210 100% 11%;
+
+    --secondary: 210 30% 15.9%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 210 30% 15.9%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 210 30% 15.9%;
+    --accent-foreground: 0 0% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 210 30% 15.9%;
+    --input: 210 30% 15.9%;
+    --ring: 84 65% 52%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Custom styles */
+.story-link {
+  @apply relative inline-block after:content-[''] after:absolute after:w-full after:scale-x-0 after:h-0.5 after:bottom-0 after:left-0 after:bg-primary after:origin-bottom-right after:transition-transform after:duration-300 hover:after:scale-x-100 hover:after:origin-bottom-left;
+}
+
+.hover-scale {
+  @apply transition-transform duration-200 hover:scale-105;
+}
+
+.pulse {
+  @apply animate-[pulse_2s_cubic-bezier(0.4,0,0.6,1)_infinite];
+}
